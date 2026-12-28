@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pyc
+.env
+token.csv
+*secure-connect*.zip
+*.sqlite
+*.db
+*.csv
+*.xlsx
+*.parquet/
+*.parquet
+.DS_Store

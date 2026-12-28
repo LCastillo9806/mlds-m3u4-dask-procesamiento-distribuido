@@ -1,0 +1,10 @@
+dask[complete]
+dask-ml
+pandas
+numpy
+pyarrow
+h5py
+psutil
+scikit-learn
+matplotlib
+jupyter
